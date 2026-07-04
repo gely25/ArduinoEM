@@ -22,8 +22,8 @@
 #define BMP_ADDRESS 0x76
 #define AHT_ADDRESS 0x38
 
-const char* ssid = "HONOR X5c";
-const char* password = "samira25#";
+const char* ssid = "";
+const char* password = "";
 
 WebServer server(80);
 
